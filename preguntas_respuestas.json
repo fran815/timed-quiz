@@ -1,0 +1,32 @@
+[
+    {
+        "pregunta": "¿De que color es el traje de Santa Claus?",
+        "opciones": ["Verde","Rojo","Azul","Amarillo"],
+        "respuesta": "b",
+        "valor": 20
+    },
+    {
+        "pregunta": "¿Cuantos reyes magos son en la historia?",
+        "opciones": ["1","2","3","4"],
+        "respuesta": "c",
+        "valor": 20
+    },
+    {
+        "pregunta": "¿Quien es el doctor mas famoso de Mexico?",
+        "opciones": ["Chespirito","Dr. Chapatin","Dr. Simi","Dr. House"],
+        "respuesta": "c",
+        "valor": 20
+    },
+    {
+        "pregunta": "¿Cual lugar es mas nice?",
+        "opciones": ["Aurrera","Soriana","Walmart","Liverpool"],
+        "respuesta": "d",
+        "valor": 20
+    },
+    {
+        "pregunta": "¿A que jugador le dicen 'el bicho'?",
+        "opciones": ["Messi","Ronladinho","Neymar","Cristiano Ronaldo"],
+        "respuesta": "d",
+        "valor": 20
+    }
+]
